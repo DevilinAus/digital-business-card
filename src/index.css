@@ -1,0 +1,24 @@
+body {
+  display: flex;
+  justify-content: center;
+  margin: 0px;
+  background-color: #23252c;
+}
+
+.business-card {
+  width: 317px;
+  max-width: 317px;
+  height: 780px;
+  margin-top: 44px;
+}
+
+main {
+  width: 317px;
+  height: 780px;
+  margin-top: 44px;
+}
+
+header img {
+  width: 100%;
+  height: auto;
+}
